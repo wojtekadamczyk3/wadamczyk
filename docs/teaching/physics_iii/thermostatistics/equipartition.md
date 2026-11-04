@@ -1,15 +1,5 @@
 # Equipartition theorem
 
-For a classical system in thermal equilibrium, each independent quadratic term in the Hamiltonian contributes $\tfrac12 k_B T$ when its coordinate is integrated over the full real line. For a one-dimensional harmonic oscillator,
-
-$$
-H(x,p)=\frac{p^2}{2m}+ax^2,\qquad
-\langle U\rangle=\langle K\rangle=\frac{k_BT}{2},\qquad
-\langle H\rangle=k_BT.
-$$
-
-Increasing the stiffness $a$ narrows the position distribution without changing the classical mean energy at fixed temperature. These are equilibrium distributions, not trajectories of a particle. The simulation uses units with $k_B=\hbar=1$.
-
 <style>
 .eq-app { border: 1px solid #cbd5e1; border-radius: 14px; padding: 18px; margin: 1.5em 0; background: #fff; color: #263952; }
 .eq-controls { display: grid; grid-template-columns: repeat(auto-fit,minmax(190px,1fr)); gap: 12px 22px; margin-bottom: 14px; }
@@ -47,46 +37,6 @@ Increasing the stiffness $a$ narrows the position distribution without changing 
   </div>
   <p class="eq-result" id="eq-result" aria-live="polite"></p>
 </div>
-
-## Classical position average
-
-The normalized position density and its mean potential energy are
-
-$$
-p_{\mathrm{cl}}(x)=\sqrt{\frac{\beta a}{\pi}}e^{-\beta ax^2},\qquad
-\langle U\rangle=\int_{-\infty}^{\infty}p_{\mathrm{cl}}(x)ax^2\,dx=\frac{1}{2\beta}.
-$$
-
-Only $x\geq0$ is displayed. By symmetry, twice the area under $p(x)U(x)$ on the positive half-line equals $\langle U\rangle$. A density times energy and an energy have different units: the classical panel's dashed mean uses the separate right-hand axis. See [Tong's discussion of classical equipartition](https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S2.html).
-
-## Quantum levels and thermal excitation
-
-The oscillator has levels $E_n=(n+\tfrac12)\Delta$, where $\Delta=\hbar\omega$ and $a=m\omega^2/2$. Their equilibrium probabilities are
-
-$$
-P_n=(1-e^{-\beta\Delta})e^{-n\beta\Delta}.
-$$
-
-Define the mean **energy above the ground state** by
-
-$$
-E_{\mathrm{th}}=\langle H\rangle-E_0
-=\frac{\Delta}{e^{\beta\Delta}-1},\qquad
-U_{\mathrm{th}}=\langle U\rangle-U_0=\frac{E_{\mathrm{th}}}{2},
-$$
-
-where $E_0=\Delta/2$ and $U_0=\Delta/4$. The quantum contribution panel plots one stem at each excitation energy $\epsilon_n=n\Delta$, of height $P_n\epsilon_n/2$. **The sum of the stem heights is $U_{\mathrm{th}}$**; it is not an area under a position curve. The ground state contributes zero to this excitation energy. Increasing $\Delta$ moves the stems farther apart on this energy axis. The mean includes all levels, including any outside the visible window. These follow from the [harmonic-oscillator partition function in Cambridge's statistical mechanics notes, §3.4.1](https://www.damtp.cam.ac.uk/user/rrh1/notes/sphys.pdf).
-
-Position remains continuous even when the energies are discrete. In the first panel the thermal quantum position density is
-
-$$
-p_{\mathrm{q}}(x)=\sqrt{\frac{\alpha}{\pi}}e^{-\alpha x^2},\qquad
-\alpha=\frac{2a}{\Delta}\tanh\!\left(\frac{\beta\Delta}{2}\right).
-$$
-
-Its variance remains nonzero at zero temperature. Subtracting a constant ground-state energy does not remove these quantum fluctuations; the first panel still shows the physical potential $ax^2$. The relation $\langle U\rangle=\langle H\rangle/2$ and the position variance are derived in [Cambridge's thermal physics solutions, question 4](https://www.tcm.phy.cam.ac.uk/~nrc25/tp2-new/exams/TP2-2014-solutions.pdf).
-
-The two controls $a$ and $\Delta$ specify a family of oscillators: in the chosen units, their mass is $m=2a/\Delta^2$, displayed when quantization is enabled. Changing $a$ at fixed $\Delta$ therefore also changes the mass. At fixed mass, the level spacing would instead grow as $\sqrt a$.
 
 <script src="equipartition-model.js" defer></script>
 <script src="equipartition.js" defer></script>
