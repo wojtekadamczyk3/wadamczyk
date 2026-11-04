@@ -1135,24 +1135,6 @@
         
       
       
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    Equipartition theorem
-  
-
-    
-  </span>
-  
-  
-
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
       <a href="equipartition.html" class="md-nav__link md-nav__link--active">
         
   
@@ -1169,47 +1151,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      Table of contents
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#classical-position-average" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Classical position average
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#quantum-levels-and-thermal-excitation" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Quantum levels and thermal excitation
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
       
     </li>
   
@@ -1972,13 +1913,6 @@
 
 
 <h1 id="equipartition-theorem">Equipartition theorem</h1>
-<p>For a classical system in thermal equilibrium, each independent quadratic term in the Hamiltonian contributes <span class="arithmatex">\(\tfrac12 k_B T\)</span> when its coordinate is integrated over the full real line. For a one-dimensional harmonic oscillator,</p>
-<div class="arithmatex">\[
-H(x,p)=\frac{p^2}{2m}+ax^2,\qquad
-\langle U\rangle=\langle K\rangle=\frac{k_BT}{2},\qquad
-\langle H\rangle=k_BT.
-\]</div>
-<p>Increasing the stiffness <span class="arithmatex">\(a\)</span> narrows the position distribution without changing the classical mean energy at fixed temperature. These are equilibrium distributions, not trajectories of a particle. The simulation uses units with <span class="arithmatex">\(k_B=\hbar=1\)</span>.</p>
 <style>
 .eq-app { border: 1px solid #cbd5e1; border-radius: 14px; padding: 18px; margin: 1.5em 0; background: #fff; color: #263952; }
 .eq-controls { display: grid; grid-template-columns: repeat(auto-fit,minmax(190px,1fr)); gap: 12px 22px; margin-bottom: 14px; }
@@ -2017,32 +1951,6 @@ H(x,p)=\frac{p^2}{2m}+ax^2,\qquad
   <p class="eq-result" id="eq-result" aria-live="polite"></p>
 </div>
 
-<h2 id="classical-position-average">Classical position average</h2>
-<p>The normalized position density and its mean potential energy are</p>
-<div class="arithmatex">\[
-p_{\mathrm{cl}}(x)=\sqrt{\frac{\beta a}{\pi}}e^{-\beta ax^2},\qquad
-\langle U\rangle=\int_{-\infty}^{\infty}p_{\mathrm{cl}}(x)ax^2\,dx=\frac{1}{2\beta}.
-\]</div>
-<p>Only <span class="arithmatex">\(x\geq0\)</span> is displayed. By symmetry, twice the area under <span class="arithmatex">\(p(x)U(x)\)</span> on the positive half-line equals <span class="arithmatex">\(\langle U\rangle\)</span>. A density times energy and an energy have different units: the classical panel's dashed mean uses the separate right-hand axis. See <a href="https://www.damtp.cam.ac.uk/user/tong/statphys/statmechhtml/S2.html">Tong's discussion of classical equipartition</a>.</p>
-<h2 id="quantum-levels-and-thermal-excitation">Quantum levels and thermal excitation</h2>
-<p>The oscillator has levels <span class="arithmatex">\(E_n=(n+\tfrac12)\Delta\)</span>, where <span class="arithmatex">\(\Delta=\hbar\omega\)</span> and <span class="arithmatex">\(a=m\omega^2/2\)</span>. Their equilibrium probabilities are</p>
-<div class="arithmatex">\[
-P_n=(1-e^{-\beta\Delta})e^{-n\beta\Delta}.
-\]</div>
-<p>Define the mean <strong>energy above the ground state</strong> by</p>
-<div class="arithmatex">\[
-E_{\mathrm{th}}=\langle H\rangle-E_0
-=\frac{\Delta}{e^{\beta\Delta}-1},\qquad
-U_{\mathrm{th}}=\langle U\rangle-U_0=\frac{E_{\mathrm{th}}}{2},
-\]</div>
-<p>where <span class="arithmatex">\(E_0=\Delta/2\)</span> and <span class="arithmatex">\(U_0=\Delta/4\)</span>. The quantum contribution panel plots one stem at each excitation energy <span class="arithmatex">\(\epsilon_n=n\Delta\)</span>, of height <span class="arithmatex">\(P_n\epsilon_n/2\)</span>. <strong>The sum of the stem heights is <span class="arithmatex">\(U_{\mathrm{th}}\)</span></strong>; it is not an area under a position curve. The ground state contributes zero to this excitation energy. Increasing <span class="arithmatex">\(\Delta\)</span> moves the stems farther apart on this energy axis. The mean includes all levels, including any outside the visible window. These follow from the <a href="https://www.damtp.cam.ac.uk/user/rrh1/notes/sphys.pdf">harmonic-oscillator partition function in Cambridge's statistical mechanics notes, §3.4.1</a>.</p>
-<p>Position remains continuous even when the energies are discrete. In the first panel the thermal quantum position density is</p>
-<div class="arithmatex">\[
-p_{\mathrm{q}}(x)=\sqrt{\frac{\alpha}{\pi}}e^{-\alpha x^2},\qquad
-\alpha=\frac{2a}{\Delta}\tanh\!\left(\frac{\beta\Delta}{2}\right).
-\]</div>
-<p>Its variance remains nonzero at zero temperature. Subtracting a constant ground-state energy does not remove these quantum fluctuations; the first panel still shows the physical potential <span class="arithmatex">\(ax^2\)</span>. The relation <span class="arithmatex">\(\langle U\rangle=\langle H\rangle/2\)</span> and the position variance are derived in <a href="https://www.tcm.phy.cam.ac.uk/~nrc25/tp2-new/exams/TP2-2014-solutions.pdf">Cambridge's thermal physics solutions, question 4</a>.</p>
-<p>The two controls <span class="arithmatex">\(a\)</span> and <span class="arithmatex">\(\Delta\)</span> specify a family of oscillators: in the chosen units, their mass is <span class="arithmatex">\(m=2a/\Delta^2\)</span>, displayed when quantization is enabled. Changing <span class="arithmatex">\(a\)</span> at fixed <span class="arithmatex">\(\Delta\)</span> therefore also changes the mass. At fixed mass, the level spacing would instead grow as <span class="arithmatex">\(\sqrt a\)</span>.</p>
 <script src="equipartition-model.js" defer></script>
 <script src="equipartition.js" defer></script>
 
