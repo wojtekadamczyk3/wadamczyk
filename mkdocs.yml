@@ -31,9 +31,13 @@ nav:
       - "Chapter 7: Quantum Error Correction": teaching/quantum_information_processing/chapters/07_quantum_error_correction.md
       - "Chapter 8: Stabiliser Formalism": teaching/quantum_information_processing/chapters/08_stabiliser_formalism.md
     - "Physics III - ETH Zurich":
-      - "Spatial measurements of light": teaching/physics_iii/spatial_measurements_of_light.md
-      - "Michelson Interferometer": teaching/physics_iii/michelson_interferometer.md
-      - "X-Rays and Bragg Scattering": teaching/physics_iii/xrays_and_bragg_scattering.md
+      - "Waves and Optics":
+        - "Spatial measurements of light": teaching/physics_iii/waves_and_optics/spatial_measurements_of_light.md
+        - "Michelson Interferometer": teaching/physics_iii/waves_and_optics/michelson_interferometer.md
+        - "X-Rays and Bragg Scattering": teaching/physics_iii/waves_and_optics/xrays_and_bragg_scattering.md
+      - "Thermostatistics":
+        - "Introduction": teaching/physics_iii/thermostatistics/index.md
+        - "Equipartition theorem": teaching/physics_iii/thermostatistics/equipartition.md
   - "Random Walk":
     - "Quantum Optics":
       - "Light-Matter Interaction": random_walk/quantum_optics/rabi_frequencies.md

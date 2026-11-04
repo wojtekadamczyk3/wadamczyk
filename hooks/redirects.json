@@ -27,5 +27,8 @@
   "qip1_2025/ch6.html": "teaching/quantum_information_processing/chapters/06_open_quantum_systems.html",
   "qip1_2025/organisation.html": "teaching/quantum_information_processing/index.html",
   "random_walk/classical_optics/aberations/aberations_propagator.html": "random_walk/classical_optics/aberrations/index.html",
-  "teaching/quantum_information_processing/organisation.html": "teaching/quantum_information_processing/index.html"
+  "teaching/quantum_information_processing/organisation.html": "teaching/quantum_information_processing/index.html",
+  "teaching/physics_iii/spatial_measurements_of_light.html": "teaching/physics_iii/waves_and_optics/spatial_measurements_of_light.html",
+  "teaching/physics_iii/michelson_interferometer.html": "teaching/physics_iii/waves_and_optics/michelson_interferometer.html",
+  "teaching/physics_iii/xrays_and_bragg_scattering.html": "teaching/physics_iii/waves_and_optics/xrays_and_bragg_scattering.html"
 }
